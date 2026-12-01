@@ -1,235 +1,668 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>WeebVerse | Anime & Movies</title>
+    <meta charset="UTF-8">
 
-  <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!-- Bootstrap Icons -->
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <meta name="description"
+        content="WeebVerse - Your futuristic anime and movie destination.">
 
-  <!-- Custom CSS -->
-  <link rel="stylesheet" href="style.css">
+    <title>WeebVerse | Anime & Movie Hub</title>
+
+    <!-- Bootstrap -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+        rel="stylesheet">
+
+    <!-- Google Font -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Rajdhani:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- =========================
-       NAVBAR
-  ========================== -->
-  <nav class="navbar navbar-expand-lg navbar-dark fixed-top weeb-navbar">
-    <div class="container-fluid px-3 px-lg-5">
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
 
-      <!-- LEFT: LOGO / BRAND -->
-      <a class="navbar-brand weeb-brand" href="#home">
-        <i class="bi bi-film brand-icon"></i>
-        <span>Weeb<span class="brand-green">Verse</span></span>
-      </a>
+<nav class="cyber-navbar">
 
-      <!-- MOBILE TOGGLER -->
-      <button class="navbar-toggler" type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#weebNav"
-              aria-controls="weebNav"
-              aria-expanded="false"
-              aria-label="Toggle navigation">
-        <span class="navbar-toggler-icon"></span>
-      </button>
+    <div class="container-fluid nav-wrapper">
 
-      <!-- MIDDLE: NAVIGATION -->
-      <div class="collapse navbar-collapse" id="weebNav">
-        <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-center">
-          <li class="nav-item">
-            <a class="nav-link active" href="#home">Home</a>
-          </li>
+        <!-- BRAND -->
 
-          <li class="nav-item">
-            <a class="nav-link" href="#anime">Anime</a>
-          </li>
+        <a href="#" class="cyber-brand">
 
-          <li class="nav-item">
-            <a class="nav-link" href="#movies">Movies</a>
-          </li>
+            <span class="brand-symbol">
+                ◈
+            </span>
 
-          <li class="nav-item">
-            <a class="nav-link" href="#search">
-              Search <i class="bi bi-search ms-1"></i>
+            <span class="brand-name">
+                WEEB<span>VERSE</span>
+            </span>
+
+            <span class="brand-cursor">
+                _
+            </span>
+
+        </a>
+
+
+        <!-- DESKTOP NAVIGATION -->
+
+        <div class="desktop-navigation">
+
+            <a href="#home" class="cyber-nav-link active">
+                <i class="bi bi-house-door"></i>
+                <span>HOME</span>
             </a>
-          </li>
-        </ul>
 
-        <!-- RIGHT: SIGN IN -->
-        <div class="nav-signin-wrapper">
-          <a href="#" class="signin-btn">
-            <span>Sign In</span>
-            <i class="bi bi-person-circle"></i>
-          </a>
+            <a href="#anime" class="cyber-nav-link">
+                <i class="bi bi-stars"></i>
+                <span>ANIME</span>
+            </a>
+
+            <a href="#movies" class="cyber-nav-link">
+                <i class="bi bi-film"></i>
+                <span>MOVIES</span>
+            </a>
+
+            <a href="#search" class="cyber-nav-link">
+                <i class="bi bi-search"></i>
+                <span>SEARCH</span>
+            </a>
+
         </div>
-      </div>
+
+
+        <!-- AUTHENTICATION -->
+
+        <div class="nav-auth">
+
+            <a href="#" class="cyber-login">
+                SIGN IN
+            </a>
+
+            <a href="#" class="cyber-signup">
+                SIGN UP
+            </a>
+
+        </div>
+
+
+        <!-- MOBILE MENU BUTTON -->
+
+        <button
+            class="mobile-menu-button"
+            id="mobileMenuButton"
+            type="button">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
     </div>
-  </nav>
 
 
-  <!-- =========================
-       HERO / HOME
-  ========================== -->
-  <main>
+    <!-- MOBILE NAVIGATION -->
 
-    <section id="home" class="hero-section">
-      <div class="hero-overlay"></div>
+    <div class="mobile-navigation" id="mobileNavigation">
 
-      <div class="container hero-content">
-        <div class="row">
-          <div class="col-12 col-lg-9 col-xl-8">
+        <a href="#home" class="mobile-nav-link">
+            <i class="bi bi-house-door"></i>
+            HOME
+        </a>
 
-            <div class="hero-glow-line"></div>
+        <a href="#anime" class="mobile-nav-link">
+            <i class="bi bi-stars"></i>
+            ANIME
+        </a>
+
+        <a href="#movies" class="mobile-nav-link">
+            <i class="bi bi-film"></i>
+            MOVIES
+        </a>
+
+        <a href="#search" class="mobile-nav-link">
+            <i class="bi bi-search"></i>
+            SEARCH
+        </a>
+
+        <div class="mobile-auth">
+
+            <a href="#" class="cyber-login">
+                SIGN IN
+            </a>
+
+            <a href="#" class="cyber-signup">
+                SIGN UP
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- SYSTEM STATUS -->
+
+    <div class="system-status">
+
+        <span class="status-indicator"></span>
+
+        <span>SYSTEM ONLINE</span>
+
+        <span class="status-separator">///</span>
+
+        <span>NETWORK SECURE</span>
+
+    </div>
+
+</nav>
+
+
+
+<!-- =========================================================
+     MAIN CONTENT
+========================================================= -->
+
+<main id="home">
+
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+
+<section class="hero-section">
+
+    <div class="cyber-grid"></div>
+
+    <div class="hero-glow"></div>
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="system-label">
+                <span class="terminal-symbol">></span>
+                INITIALIZING WEEBVERSE...
+            </div>
+
 
             <h1 class="hero-title">
-              WeebVerse
+
+                ENTER THE
+                <span>WEEBVERSE</span>
+
             </h1>
 
-            <h4 class="hero-subtitle">
-              Your ultimate Anime and Movie stop -
-              <span id="typewriter"></span><span class="cursor">|</span>
-            </h4>
 
-            <h5 class="hero-description">
-              Discover the best anime series and blockbuster movies.
-              Stream unlimited content from the world's top platforms.
-            </h5>
+            <p class="hero-description">
+
+                Your ultimate destination for anime and movies.
+                Discover new worlds, legendary characters and
+                unforgettable stories.
+
+            </p>
+
 
             <div class="hero-buttons">
-              <a href="#anime" class="hero-btn primary-btn">
-                <i class="bi bi-play-fill"></i>
-                Explore anime
-              </a>
 
-              <a href="#movies" class="hero-btn secondary-btn">
-                <i class="bi bi-film"></i>
-                Browse movies
-              </a>
+                <a href="#anime" class="cyber-primary-button">
+
+                    <i class="bi bi-stars"></i>
+
+                    EXPLORE ANIME
+
+                </a>
+
+
+                <a href="#movies" class="cyber-secondary-button">
+
+                    <i class="bi bi-film"></i>
+
+                    BROWSE MOVIES
+
+                </a>
+
             </div>
 
-          </div>
+
+            <!-- STATISTICS -->
+
+            <div class="stats-grid">
+
+                <div class="stat-box">
+
+                    <div class="stat-number">
+                        0
+                    </div>
+
+                    <div class="stat-label">
+                        ANIME TITLES
+                    </div>
+
+                </div>
+
+
+                <div class="stat-box">
+
+                    <div class="stat-number">
+                        0
+                    </div>
+
+                    <div class="stat-label">
+                        MOVIES
+                    </div>
+
+                </div>
+
+
+                <div class="stat-box">
+
+                    <div class="stat-number">
+                        0
+                    </div>
+
+                    <div class="stat-label">
+                        STREAMING SOURCES
+                    </div>
+
+                </div>
+
+
+                <div class="stat-box">
+
+                    <div class="stat-number">
+                        0
+                    </div>
+
+                    <div class="stat-label">
+                        COUNTRIES
+                    </div>
+
+                </div>
+
+            </div>
+
         </div>
-      </div>
-    </section>
+
+    </div>
+
+</section>
 
 
-    <!-- =========================
-         STATS
-    ========================== -->
-    <section class="stats-section">
-      <div class="container">
-        <div class="stats-box">
 
-          <div class="stat-item">
-            <h3>2,500+ Anime titles</h3>
-          </div>
+<!-- =========================================================
+     SEARCH
+========================================================= -->
 
-          <div class="stat-item">
-            <h3>1,200+ Movies</h3>
-          </div>
+<section id="search" class="search-section">
 
-          <div class="stat-item">
-            <h3>50+ streaming sources</h3>
-          </div>
+    <div class="container">
 
-          <div class="stat-item">
-            <h3>180+ Countries</h3>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-
-    <!-- =========================
-         ANIME SECTION
-    ========================== -->
-    <section id="anime" class="content-section">
-      <div class="container">
         <div class="section-heading">
-          <span class="section-tag">01 / ANIME</span>
-          <h2>Explore Anime</h2>
-          <p>Find your next anime obsession.</p>
+
+            <span class="section-code">
+                [01]
+            </span>
+
+            <h2>
+                SEARCH DATABASE
+            </h2>
+
+            <p>
+                Search anime, movies and genres across the network.
+            </p>
+
         </div>
-      </div>
-    </section>
 
 
-    <!-- =========================
-         MOVIES SECTION
-    ========================== -->
-    <section id="movies" class="content-section movie-section">
-      <div class="container">
-        <div class="section-heading">
-          <span class="section-tag">02 / MOVIES</span>
-          <h2>Browse Movies</h2>
-          <p>Discover movies worth watching.</p>
-        </div>
-      </div>
-    </section>
+        <div class="cyber-search-box">
 
-
-    <!-- =========================
-         SEARCH SECTION
-    ========================== -->
-    <section id="search" class="search-section">
-      <div class="container">
-        <div class="search-container">
-
-          <span class="section-tag">03 / SEARCH</span>
-
-          <h2>Search Movies and Anime</h2>
-
-          <p class="search-description">
-            Search through your favourite movies and anime.
-          </p>
-
-          <form id="searchForm" class="search-form">
             <div class="search-input-wrapper">
-              <i class="bi bi-search"></i>
 
-              <input
-                type="text"
-                id="searchInput"
-                placeholder="Enter movie or anime title..."
-                autocomplete="off"
-              >
+                <i class="bi bi-search"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search anime, movies, genres...">
+
             </div>
 
-            <button type="submit" class="search-button">
-              <i class="bi bi-search"></i>
-              Search
-            </button>
-          </form>
 
-          <div id="searchMessage" class="search-message"></div>
+            <select id="contentType">
+
+                <option value="">
+                    ALL CONTENT
+                </option>
+
+                <option value="anime">
+                    ANIME
+                </option>
+
+                <option value="movie">
+                    MOVIES
+                </option>
+
+            </select>
+
+
+            <select id="genreSelect">
+
+                <option value="">
+                    ALL GENRES
+                </option>
+
+                <option value="action">
+                    ACTION
+                </option>
+
+                <option value="adventure">
+                    ADVENTURE
+                </option>
+
+                <option value="comedy">
+                    COMEDY
+                </option>
+
+                <option value="fantasy">
+                    FANTASY
+                </option>
+
+            </select>
+
+
+            <button
+                class="search-button"
+                id="searchButton">
+
+                SEARCH
+
+            </button>
 
         </div>
-      </div>
-    </section>
 
-  </main>
+    </div>
 
-
-  <!-- =========================
-       FOOTER
-  ========================== -->
-  <footer class="footer">
-    <p>© 2026 WeebVerse. Built for anime & movie lovers.</p>
-  </footer>
+</section>
 
 
-  <!-- Bootstrap JS -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
-  <!-- Custom JS -->
-  <script src="script.js"></script>
+<!-- =========================================================
+     ANIME
+========================================================= -->
+
+<section id="anime" class="content-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-code">
+                [02]
+            </span>
+
+            <h2>
+                TRENDING ANIME
+            </h2>
+
+            <p>
+                Watch the latest episodes from Japan.
+                Subbed and dubbed options available.
+            </p>
+
+        </div>
+
+
+        <div id="animeGrid" class="row g-4">
+
+            <!-- Anime cards are generated by JavaScript -->
+        
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     MOVIES
+========================================================= -->
+
+<section id="movies" class="content-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <span class="section-code">
+                [03]
+            </span>
+
+            <h2>
+                BLOCKBUSTER MOVIES
+            </h2>
+
+            <p>
+                Explore Hollywood hits, indie gems,
+                and international cinema.
+            </p>
+
+        </div>
+
+
+        <div id="movieGrid" class="row g-4">
+
+            <!-- Movie cards are generated by JavaScript -->
+        
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =========================================================
+     FEATURES
+========================================================= -->
+
+<section class="features-section">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+
+            <span class="section-code">
+                [04]
+            </span>
+
+            <h2>
+                WHY CHOOSE WEEBVERSE?
+            </h2>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-lightning-charge"></i>
+                    </div>
+
+                    <h3>
+                        LIGHTNING FAST
+                    </h3>
+
+                    <p>
+                        Fast search and responsive browsing
+                        designed for instant access.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-shield-check"></i>
+                    </div>
+
+                    <h3>
+                        SAFE & SECURE
+                    </h3>
+
+                    <p>
+                        Curated links and a secure browsing
+                        experience.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-phone"></i>
+                    </div>
+
+                    <h3>
+                        ANY DEVICE
+                    </h3>
+
+                    <p>
+                        Designed to work across desktop,
+                        mobile and tablet screens.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">
+                        <i class="bi bi-infinity"></i>
+                    </div>
+
+                    <h3>
+                        UNLIMITED ACCESS
+                    </h3>
+
+                    <p>
+                        Explore a huge collection of
+                        entertainment content.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+</main>
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+
+<footer class="cyber-footer">
+
+    <div class="container">
+
+        <div class="footer-brand">
+            ◈ WEEBVERSE_
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="#home">
+                HOME
+            </a>
+
+            <a href="#anime">
+                ANIME
+            </a>
+
+            <a href="#movies">
+                MOVIES
+            </a>
+
+            <a href="#search">
+                SEARCH
+            </a>
+
+        </div>
+
+
+        <div class="footer-system">
+
+            <span class="status-indicator"></span>
+
+            SYSTEM OPERATIONAL
+
+        </div>
+
+
+        <p class="copyright">
+
+            © 2026 WeebVerse.
+            All rights reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- Bootstrap JavaScript -->
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+</script>
+
+
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
 
 </body>
 </html>
